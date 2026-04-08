@@ -82,6 +82,12 @@ document.addEventListener('DOMContentLoaded', () => {
       el.textContent = '∞';
       return;
     }
+
+    // Special case for ZERO text
+    if (el.classList.contains('stat-zero')) {
+      el.textContent = 'ZERO';
+      return;
+    }
     
     const duration = 1500;
     const start = performance.now();
