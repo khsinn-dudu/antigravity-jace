@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>왜 마케터가 안티그래비티를 써야 할까? — Antigravity</title>
+  <meta name="description" content="개발자 기다릴 필요 없이, 마케터가 직접 만드는 시대. 안티그래비티가 마케터에게 필요한 3가지 이유." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- Progress Bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🚀</span>
+        <span class="logo-text">Antigravity<span class="logo-dot">.</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">소개</a></li>
+        <li><a href="page2.html" class="active">왜 써야 할까?</a></li>
+        <li><a href="page3.html">활용 시나리오</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="page-hero-content">
+      <div class="chapter-number">02</div>
+      <h1 class="page-hero-title">왜 마케터가<br />안티그래비티를 써야 할까?</h1>
+      <p class="page-hero-desc">개발자 없이도, 코딩 몰라도, 마케터가 직접 IT 도구를 만드는 시대.</p>
+    </div>
+  </section>
+
+  <!-- Reason Cards Section -->
+  <section class="chapter" id="reasons">
+    <div class="chapter-content">
+
+      <!-- Reason 1 -->
+      <div class="reason-card anim-fade-up">
+        <div class="reason-number">①</div>
+        <div class="reason-body">
+          <h2 class="reason-title">개발자 기다릴 필요가 없습니다</h2>
+          <p class="reason-desc">
+            간단한 랜딩 페이지 수정이나 데이터 수집 도구는 마케터가 직접 만들 수 있습니다.
+            기획안을 던지면 AI가 <strong>1분 만에 초안</strong>을 뽑아주니 캠페인 실행 속도가 압도적으로 빨라집니다.
+          </p>
+          <div class="reason-visual">
+            <div class="speed-comparison">
+              <div class="speed-bar slow">
+                <span class="speed-label">기존 방식</span>
+                <div class="speed-fill" style="width: 100%;">
+                  <span>2~3일 대기</span>
+                </div>
+              </div>
+              <div class="speed-bar fast">
+                <span class="speed-label">안티그래비티</span>
+                <div class="speed-fill" style="width: 15%;">
+                  <span>1분</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reason-icon-area">
+          <div class="reason-icon-circle">
+            <span>⚡</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reason 2 -->
+      <div class="reason-card anim-fade-up">
+        <div class="reason-number">②</div>
+        <div class="reason-body">
+          <h2 class="reason-title">스스로 고칩니다 (Self-Healing)</h2>
+          <p class="reason-desc">
+            일반 AI는 코드가 틀리면 "미안해, 다시 짜줄게"라고 <strong>말만</strong> 하지만,
+            안티그래비티는 코드를 돌려보다가 에러가 나면 <strong>지가 알아서 다시 고칩니다.</strong>
+          </p>
+          <p class="reason-desc">
+            마케터는 기술적 오류를 몰라도 <em>"잘 안 되는데?"</em>라고 한마디만 하면 됩니다.
+          </p>
+          <div class="self-heal-demo">
+            <div class="heal-step">
+              <span class="heal-icon">🔨</span>
+              <span>코드 실행</span>
+            </div>
+            <div class="heal-arrow">→</div>
+            <div class="heal-step error">
+              <span class="heal-icon">❌</span>
+              <span>에러 발생</span>
+            </div>
+            <div class="heal-arrow">→</div>
+            <div class="heal-step fix">
+              <span class="heal-icon">🔧</span>
+              <span>자동 수정</span>
+            </div>
+            <div class="heal-arrow">→</div>
+            <div class="heal-step success">
+              <span class="heal-icon">✅</span>
+              <span>완성!</span>
+            </div>
+          </div>
+        </div>
+        <div class="reason-icon-area">
+          <div class="reason-icon-circle">
+            <span>🩹</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Reason 3 -->
+      <div class="reason-card anim-fade-up">
+        <div class="reason-number">③</div>
+        <div class="reason-body">
+          <h2 class="reason-title">실제로 인터넷을 돌아다닙니다</h2>
+          <p class="reason-desc">
+            "경쟁사 사이트 5곳 가서 가격 정보 긁어와서 엑셀로 만들어줘"라고 시키면,
+            안티그래비티는 <strong>브라우저를 직접 띄워</strong> 정보를 수집하고 파일을 생성합니다.
+          </p>
+          <p class="reason-desc">
+            단순 반복 업무(노가다)를 <strong>완전히 대체</strong>합니다.
+          </p>
+          <div class="browser-demo anim-fade-up">
+            <div class="browser-window">
+              <div class="browser-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="browser-content">
+                <div class="browser-steps">
+                  <div class="browser-step active">🌐 사이트 A 방문</div>
+                  <div class="browser-step">🌐 사이트 B 방문</div>
+                  <div class="browser-step">🌐 사이트 C 방문</div>
+                  <div class="browser-step">📊 데이터 수집</div>
+                  <div class="browser-step">📁 엑셀 파일 생성</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="reason-icon-area">
+          <div class="reason-icon-circle">
+            <span>🌐</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Page Navigation -->
+  <div class="page-nav">
+    <div class="page-nav-inner">
+      <a href="index.html" class="btn btn-ghost page-nav-prev">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+        <span>소개</span>
+      </a>
+      <div class="page-nav-info">
+        <span class="page-nav-current">2 / 3</span>
+      </div>
+      <a href="page3.html" class="btn btn-primary page-nav-next">
+        <span>활용 시나리오</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="logo-icon">🚀</span>
+        <span class="logo-text">Antigravity</span>
+      </div>
+      <p class="footer-text">
+        안티그래비티와 함께라면 코딩의 한계는 없습니다.<br />
+        마케터도 개발자처럼!
+      </p>
+      <div class="footer-links">
+        <a href="index.html">소개</a>
+        <a href="page2.html">왜 써야 할까?</a>
+        <a href="page3.html">활용 시나리오</a>
+      </div>
+      <p class="footer-copy">© 2026 Antigravity. Made with 💜 by Antigravity.</p>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>

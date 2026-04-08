@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Antigravity — 마케터를 위한 AI 개발 도구</title>
+  <meta name="description" content="구글 안티그래비티(Antigravity)를 한마디로 정의하자면, 말만 하면 실제로 결과물을 만들어주는 일잘러 막내 사원입니다." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- Progress Bar -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span class="logo-icon">🚀</span>
+        <span class="logo-text">Antigravity<span class="logo-dot">.</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="메뉴 열기">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" class="active">소개</a></li>
+        <li><a href="page2.html">왜 써야 할까?</a></li>
+        <li><a href="page3.html">활용 시나리오</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✨ 마케터를 위한 AI 개발 도구</div>
+      <h1 class="hero-title">
+        <span class="hero-title-line">말만 하면 만들어주는</span>
+        <span class="hero-title-highlight">일잘러 AI, Antigravity</span>
+      </h1>
+      <p class="hero-desc">
+        챗GPT나 제미나이가 '똑똑한 백과사전'이라면,<br />
+        안티그래비티는 '손발이 달린 로봇'입니다.
+      </p>
+      <div class="hero-actions">
+        <a href="#comparison" class="btn btn-primary" id="heroStartBtn">
+          <span>자세히 알아보기</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="page2.html" class="btn btn-ghost">
+          <span>왜 써야 할까?</span>
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-number" data-count="1">0</span>
+          <span class="stat-label">분 만에 초안</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number" data-count="0">0</span>
+          <span class="stat-label">코딩 지식 필요</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-number stat-infinity" data-count="999">∞</span>
+          <span class="stat-label">가능성</span>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>스크롤하여 알아보기</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- Section: 결정적 차이 — 레시피 vs 요리사 -->
+  <section class="chapter" id="comparison">
+    <div class="chapter-header">
+      <div class="chapter-number">01</div>
+      <h2 class="chapter-title">결정적 차이</h2>
+      <p class="chapter-subtitle">'레시피' vs '요리사' — 가장 큰 차이는 <strong>결과물을 직접 만드느냐</strong>입니다.</p>
+    </div>
+    <div class="chapter-content">
+
+      <!-- Comparison Table -->
+      <div class="comparison-table-wrapper anim-fade-up">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th class="comparison-label">구분</th>
+              <th class="comparison-old">
+                <span class="comparison-icon">📖</span>
+                챗GPT / 제미나이
+              </th>
+              <th class="comparison-new">
+                <span class="comparison-icon">🚀</span>
+                안티그래비티
+              </th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="comparison-label">역할</td>
+              <td class="comparison-old">가이드북 (레시피)</td>
+              <td class="comparison-new highlight-cell">셰프 (직접 요리)</td>
+            </tr>
+            <tr>
+              <td class="comparison-label">하는 일</td>
+              <td class="comparison-old">코드를 '텍스트'로 써줌</td>
+              <td class="comparison-new highlight-cell">코드를 짜서 '파일'을 만들고 '실행'까지</td>
+            </tr>
+            <tr>
+              <td class="comparison-label">사용자 업무</td>
+              <td class="comparison-old">코드를 복사해서 어딘가에 붙여넣어야 함</td>
+              <td class="comparison-new highlight-cell">아무것도 안 해도 완성된 웹사이트가 뜸</td>
+            </tr>
+            <tr>
+              <td class="comparison-label">작동 환경</td>
+              <td class="comparison-old">브라우저 탭 안에서만 대화</td>
+              <td class="comparison-new highlight-cell">내 컴퓨터의 파일과 브라우저를 직접 제어</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Marketing Example -->
+      <div class="example-comparison anim-fade-up">
+        <h3 class="section-heading">💡 마케팅 상황 예시</h3>
+        <div class="example-grid">
+          <div class="example-card">
+            <div class="example-label bad">❌ 기존 AI (챗GPT)</div>
+            <div class="example-body">
+              <div class="example-prompt">"이벤트 페이지 만드는 코드 짜줘"</div>
+              <div class="example-result bad-result">
+                <span class="result-icon">😵</span>
+                <p>화면에 복잡한 영어 코드가 나옴.<br /><em>"이걸 어디다 쓰지? 멘붕…"</em></p>
+              </div>
+            </div>
+          </div>
+          <div class="example-card">
+            <div class="example-label good">✅ 안티그래비티</div>
+            <div class="example-body">
+              <div class="example-prompt">"이벤트 페이지 만들어줘"</div>
+              <div class="example-result good-result">
+                <span class="result-icon">🎉</span>
+                <p>내 컴퓨터에 파일을 만들고, 브라우저를 열어 실제 페이지를 바로 보여줌.<br /><em>"오! 바로 이거네!"</em></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Page Navigation -->
+  <div class="page-nav">
+    <div class="page-nav-inner">
+      <div class="page-nav-info">
+        <span class="page-nav-current">1 / 3</span>
+      </div>
+      <a href="page2.html" class="btn btn-primary page-nav-next">
+        <span>왜 마케터가 써야 할까?</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <span class="logo-icon">🚀</span>
+        <span class="logo-text">Antigravity</span>
+      </div>
+      <p class="footer-text">
+        안티그래비티와 함께라면 코딩의 한계는 없습니다.<br />
+        마케터도 개발자처럼!
+      </p>
+      <div class="footer-links">
+        <a href="index.html">소개</a>
+        <a href="page2.html">왜 써야 할까?</a>
+        <a href="page3.html">활용 시나리오</a>
+      </div>
+      <p class="footer-copy">© 2026 Antigravity. Made with 💜 by Antigravity.</p>
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
